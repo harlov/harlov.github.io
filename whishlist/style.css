@@ -15,6 +15,10 @@ a:focus-visible { outline: 3px solid #bc543a; outline-offset: 6px; border-radius
 h1 { font: 400 34px Georgia, "Times New Roman", serif; margin: 0; letter-spacing: -.7px; }
 .list-heading > span { font-size: 14px; color: var(--muted); }
 .list-heading > span span { margin-left: 12px; color: #a34a34; }
+.wishlist-note { margin-bottom: 32px; font-size: 16px; line-height: 1.65; }
+.wishlist-note p { margin: 0 0 8px; }
+.wishlist-note ul { margin: 0; padding-left: 22px; color: var(--muted); }
+.wishlist-note li + li { margin-top: 4px; }
 .category-heading { display: flex; align-items: baseline; gap: 18px; margin-bottom: 20px; }
 h2 { font-size: 19px; font-weight: 600; margin: 0; letter-spacing: -.3px; }
 .category-heading p { color: var(--muted); font-size: 14px; margin: 0; }
